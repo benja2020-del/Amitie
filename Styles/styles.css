@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    margin: 10px 100px;
+    padding: 20px 0;
+    align-items: center;
+}
+
+.header p {
+    width: 20%;
+    text-align: left;
+
+}
+
+.navbar {
+    display: flex;
+    gap: 20px;
+    width: 60%;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-item {
+    list-style-type: none;
+
+}
+
+.nav-link {
+    text-decoration: none;
+    color: black;
+}
+
+.menu-icon {
+    display: flex;
+    gap: 20px;
+    width: 20%;
+    list-style-type: none;
+    text-align: right;
+    justify-content: end;
+
+}
+
+.icon-item {
+    width: 20px;
+    height: 20px;
+
+}
+
+/* Banner */
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: grey;
+    height: 80vh;
+    gap: 40px;
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+
+.banner h2{
+    font-size: 40px;
+    width: 40%;
+}
+
+.banner p {
+    font-size: 20px;
+}
+
+.banner .btn {
+    height: 40px;
+    width: 18%;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    padding: 10px 5px;
+
+}
+
+/* Produits Phares */
+
+.produits-phares {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 120vh;
+    width: 100%;
+    align-items: center;
+    gap: 20px;
+}
+
+.produits-phares h2 {
+    text-align: center;
+}
+
+.produit{
+    display: flex;
+    width: 80%;
+    height: 55%;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    gap:20px;
+}
+
+.card {
+    height: 350px;
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.img{
+    height: 60%;
+    background-color: rgb(202, 202, 202);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.price{
+    display: flex;
+    flex-direction: column;
+    height: 40%;
+    padding: 10px 7px;
+    gap: 2px;
+}
