@@ -8,7 +8,7 @@
 </head>
 <body>
     <!-- Header -->
-     <haerder class="header">
+     <header class="header">
         <p style="color: orange; font-size: 40px; text-decoration: solid; font-style: italic;">A<span style="color: blue;">mit</span>i<span style="color: green;">é</span></p>
         <nav class="navbar">
             <li class="nav-item"><a href="#" class="nav-link">Accueil</a></li>
@@ -29,142 +29,429 @@
                 <svg class="icon-item" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M0 72C0 58.7 10.7 48 24 48L69.3 48C96.4 48 119.6 67.4 124.4 94L124.8 96L312 96L312 198.1L281 167.1C271.6 157.7 256.4 157.7 247.1 167.1C237.8 176.5 237.7 191.7 247.1 201L319.1 273C328.5 282.4 343.7 282.4 353 273L425 201C434.4 191.6 434.4 176.4 425 167.1C415.6 157.8 400.4 157.7 391.1 167.1L360.1 198.1L360.1 96L537.5 96C557.5 96 572.6 114.2 568.9 133.9L537.8 299.8C532.1 330.1 505.7 352 474.9 352L171.3 352L176.4 380.3C178.5 391.7 188.4 400 200 400L456 400C469.3 400 480 410.7 480 424C480 437.3 469.3 448 456 448L200.1 448C165.3 448 135.5 423.1 129.3 388.9L77.2 102.6C76.5 98.8 73.2 96 69.3 96L24 96C10.7 96 0 85.3 0 72zM160 528C160 501.5 181.5 480 208 480C234.5 480 256 501.5 256 528C256 554.5 234.5 576 208 576C181.5 576 160 554.5 160 528zM384 528C384 501.5 405.5 480 432 480C458.5 480 480 501.5 480 528C480 554.5 458.5 576 432 576C405.5 576 384 554.5 384 528z"/></svg>
             </li>
         </div>
-     </haerder>
+     </header>
 
      <!-- Bannière -->
     <section class="banner">
-        <h2>
-            Découvrez le Pouvoir  de l'Amitié : Produits et News 
-        </h2>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. In, repellendus!</p>
-        <button class="btn">Acherter Maintenant</button>
+
+        <!-- Caroussel  -->
+        <div class="carousel-container">
+            <div class="carousel-track">
+                <div class="item carousel-item">
+                    <h2>
+                        Découvrez le Pouvoir  de l'Amitié : Produits et News 
+                    </h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. In, repellendus!</p>
+                    <button class="btn">Acherter Maintenant</button> 
+
+                </div>
+                <div class="item carousel-item">
+                    <h2>
+                        Découvrez le Pouvoir  de l'Amitié : Produits et News 
+                    </h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. In, repellendus!</p>
+                    <button class="btn">Acherter Maintenant</button> 
+
+                </div>
+                <div class="item carousel-item">
+                    <h2>
+                        Découvrez le Pouvoir  de l'Amitié : Produits et News 
+                    </h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. In, repellendus!</p>
+                    <button class="btn">Acherter Maintenant</button> 
+
+                </div>
+
+            </div>
+
+            <button class="carousel-control prev">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg>
+            </button>
+            <button class="carousel-control next">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg>
+            </button>
+            <div class="carousel-dots"></div>
+        </div>
     </section>
     
     <!-- Produits Phares -->
      <section class="produits-phares">
         <h2>Produits Phares</h2>
-        <div class="produit">
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
+        <div class="div">
+            <div class="produit produit-1">
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
                 </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
-            </div>
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
-                </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
 
-            </div>
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
                 </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
 
-            </div>
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
                 </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
 
+                </div>
             </div>
-        </div>
-        <div class="produit">
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
-                </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
+            <div class="produit produit-2">
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
 
-            </div>
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
                 </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
 
-            </div>
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
                 </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
 
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="#" alt="Produit">
+                    </div>
+                    <div class="price">
+                        <h3>Coffer Duo Collaboration</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
+                        <h3>49.99€</h3>
+                    </div>
+                </div>
             </div>
-            <div class="card">
-                <div class="img">
-                    <img src="#" alt="Produit">
-                </div>
-                <div class="price">
-                    <h3>Coffer Duo Collaboration</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatem dolor dolores ipsa.</p>
-                    <h3>49.99€</h3>
-                </div>
 
-            </div>
         </div>
      </section>
 
      <!-- Actualités & Publications -->
+      <hr style="width: 100%;">
 
      <section class="actualite">
-        <div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
-        </div>
-        <div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
-        </div>
-        <div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
-        </div>
-        <div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
-            <div class="news"></div>
+        <h2>Actualité & Publication</h2>
+        <div class="carousel-container-news">
+            <div class="carousel-track news-track ">
+                <div class="carousel-item-news">
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card" >
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3 style="display: flex; align-items: center;"><a href="#" style="text-decoration: none; color: orangered;display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item-news">
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card" >
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3 style="display: flex; align-items: center;"><a href="#" style="text-decoration: none; color: orangered;display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item-news">
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card" >
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3 style="display: flex; align-items: center;"><a href="#" style="text-decoration: none; color: orangered;display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item-news">
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card" >
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3><a href="#" style="text-decoration: none; color: orangered; display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+
+                    <div class="news card">
+                        <div class="img">
+                            <img src="#" alt="News">
+                        </div>
+                        <div class="news-card">
+                            <h3>Rôle de la Confiance dans le Partenariat</h3>
+                            <p>Lorem ipsum dolor sit. Error voluptatem dolor dolores ipsa.</p>
+                            <p>21 novenmber 2021</p>
+                            <h3 style="display: flex; align-items: center;"><a href="#" style="text-decoration: none; color: orangered;display: flex; align-items: center; gap: 2px;">Lire plus <svg style="width: 7px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></a></h3>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control prev">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg>
+            </button>
+            <button class="carousel-control next">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg>
+            </button>
+
+            <div class="carousel-dots carousel-dots-news"></div>
         </div>
      </section>
 
-     <a href="#ben">ben</a>
+     <hr>
+
+     <!-- Témoignages -->
+
+     <section class="temoignage">
+        <h2>Témoignages</h2>
+        <div class="temoignage-container">
+            <div class="temoignage-track">
+                <img src="Images/temoignage1.jpg" alt="Témoignage 1" class="temoignage-item">
+                <img src="Images/temoignage2.jpg" alt="Témoignage 2" class="temoignage-item">
+                <img src="Images/temoignage3.jpg" alt="Témoignage 3" class="temoignage-item">
+            </div>
+            <button class="carousel-control prev">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg>
+            </button>
+            <button class="carousel-control next">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg>
+            </button>
+            <div class="carousel-dots carousel-dots-temoignage"></div>
+        </div>
+     </section>
+
+
+        <hr>
+            <!-- Newsletter -->
+        <section class="Newsletter">
+            <h2>Inscription à la Newsletter</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, suscipit. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente, aliquid!</p>
+
+            <form action="" method="post">
+                <input type="email" placeholder="Entrez votre adresse e-mail" required>
+                <button type="submit">S'inscrire</button>  
+            </form>
+        </section>
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="mention-legales">
+                    <h2>Mentions Légales</h2>
+                    <ul>
+                        <li>Mentions légales</li>
+                        <li>Politique de confidentialité</li>
+                        <li>Conditions d'utilisation</li>
+                    </ul>
+                </div>
+                <div class="social">
+                    <h2>Social</h2>
+                    <ul>
+                        <li><a href="#"><img src="Images/facebook.svg" alt="Facebook"></a></li>
+                        <li><a href="#"><img src="Images/twitter-square.svg" alt="Twitter"></a></li>
+                        <li><a href="#"><img src="Images/square-instagram.svg" alt="Instagram"></a></li>
+                        <li><a href="#"><img src="Images/linkedin.svg" alt="LinkedIn"></a></li>
+                    </ul>
+                </div>
+
+                <div class="contact">
+                    <h2>Contact</h2>
+                    <ul>
+                        <li>Email : info@amitie.com</li>
+                        <li>Téléphone : +243 833 *** **9</li>
+                        <li>Adresse : 7 Rue Poids lourd, 112 Kinshasa</li>
+                    </ul>
+                </div>
+            </div>
+            <div>
+                <p>&copy; 2023 Amitié. Tous droits réservés.</p>
+            </div>
+        </footer>
+
+
+
+     <script src="Script/main.js"></script>
 </body>
 </html>
